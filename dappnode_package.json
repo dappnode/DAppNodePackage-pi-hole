@@ -15,7 +15,7 @@
   "upstream": [
     {
       "repo": "pi-hole/docker-pi-hole",
-      "version": "2026.09.0",
+      "version": "2026.12.0",
       "arg": "UPSTREAM_VERSION"
     }
   ],
